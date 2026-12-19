@@ -1,6 +1,6 @@
 cask "safe8bit" do
-  version "0.1.23"
-  sha256 "520071314b914332930157a45e955010c39573a84db307014f4ae32eae59592b"
+  version "0.1.24"
+  sha256 "d0cb2b3e4f3f535632eaf6ad7880f17e38a17e530089578a8ce7e1f26873cbe9"
 
   url "https://github.com/safe8bit-app/homebrew-tap/releases/download/v#{version}/Safe8bit-#{version}.zip"
   name "Safe8bit"
